@@ -75,8 +75,8 @@ All credentials are verifiable on [Credly](https://www.credly.com/users/marco-an
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=maaferna&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maaferna&langs_count=8&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="165" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" height="165" />
 </p>
 
 <p align="center">

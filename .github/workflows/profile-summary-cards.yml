@@ -1,0 +1,28 @@
+name: Profile summary cards
+
+# Generates the stats and language cards shown in README.md and commits them to this repository,
+# so the profile does not depend on an external rendering service (github-readme-stats.vercel.app
+# returned 503 DEPLOYMENT_PAUSED on 2026-12-07).
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # once a day, 09:17 UTC
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: master
+          TIME_ZONE: America/Santiago
+          EXCLUDE: Jupyter Notebook
+          THEME: tokyonight
+          AUTO_PUSH: true
