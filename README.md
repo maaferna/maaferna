@@ -34,7 +34,7 @@ repositories document the architecture, methods and results without exposing cod
 | [production-scheduling-system](https://github.com/maaferna/production-scheduling-system) | Production scheduling and resource allocation over legacy data integration |
 | [metaheuristic-scheduling-case-study](https://github.com/maaferna/metaheuristic-scheduling-case-study) | MSc thesis: hybrid GRASP + VNS for job shop scheduling, 20–42% lower total tardiness than the EDD rule on 9 Taillard instances |
 | [dimensional-control-sawmill-case-study](https://github.com/maaferna/dimensional-control-sawmill-case-study) | Dimensional control of sawn lumber for SME sawmills: measurement method, spreadsheet prototype and low-cost Bluetooth capture system |
-| [EspecialidadMachineLearningTD](https://github.com/maaferna/EspecialidadMachineLearningTD) | Machine Learning specialization (Talento Digital, 2025): regression, classification, clustering, NLP, interpretability and deployment, with code |
+| [job-search-agent-system](https://github.com/maaferna/job-search-agent-system) | Agentic decision-support system for my own job search, built with Claude Code: posting triage against written rules, a CV per posting composed from verified facts, quality gates, and human approval before every submission. Architecture, decisions and reference code, documented with invented data |
 
 ## 🛠️ Tech stack
 
